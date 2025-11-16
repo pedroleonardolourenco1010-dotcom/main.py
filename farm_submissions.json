@@ -1,0 +1,134 @@
+{
+  "sub_1763330130_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439690861544869918,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439690861544869918/1439691073495502959/Training.webp?ex=691b704c&is=691a1ecc&hm=f6c836f3c102b9d93ff234b2b98713739efbf3c9f864ab93659f708f3ee89f3d&"
+    ],
+    "message_id": 1439691073826984047,
+    "status": "aprovado",
+    "submitted_at": "2025-11-16T18:55:30.991777",
+    "approved_by": 1202321513689399367,
+    "approved_at": "2025-11-16T18:55:51.999101"
+  },
+  "sub_1763331982_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439698188910067923,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439698188910067923/1439698841954684998/468Ipvb.png?ex=691b7788&is=691a2608&hm=57a4d75cf5867882233f1e3a6e6ebed2443dcd3171098060cf3df838b789e27b&"
+    ],
+    "message_id": 1439698842231771206,
+    "status": "pendente",
+    "submitted_at": "2025-11-16T19:26:22.952885"
+  },
+  "sub_1763332005_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439698188910067923,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439698188910067923/1439698936175661227/85768cb1-df88-4a28-90b0-fd12a965f44a.png?ex=691b779e&is=691a261e&hm=261ab589aee40f1a0bbfcb2a49318d53ff1a114a33a53710fa0ff415485bcbb5&"
+    ],
+    "message_id": 1439698936385372302,
+    "status": "aprovado",
+    "submitted_at": "2025-11-16T19:26:45.540497",
+    "approved_by": 1202321513689399367,
+    "approved_at": "2025-11-16T19:26:58.175759"
+  },
+  "sub_1763332918_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439702670939259054,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439702670939259054/1439702763721461901/IMG_0919.jpg?ex=691b7b2f&is=691a29af&hm=a466dca361b8c5c2c19404cbaf4e86f084dc1f4ce87005dad3922edb54e652df&"
+    ],
+    "message_id": 1439702764169986251,
+    "status": "pendente",
+    "submitted_at": "2025-11-16T19:41:58.031804"
+  },
+  "sub_1763333627_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439705717291483137,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439705717291483137/1439705739273965628/IMG_0992.jpg?ex=691b7df4&is=691a2c74&hm=73c85ed865b5cad85dbeac0042f6bf6ad87011b596eb4afc808250f47c345ec0&"
+    ],
+    "message_id": 1439705739697328168,
+    "status": "pendente",
+    "submitted_at": "2025-11-16T19:53:47.513691"
+  },
+  "sub_1763334144_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439707880218427535,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439707880218427535/1439707908173467739/IMG_0992.jpg?ex=691b7ff9&is=691a2e79&hm=eed70cfec3b67250f64db797c952d078f50b6c06b2e6d93d2bf76059c4b91fbb&"
+    ],
+    "message_id": 1439707908517396661,
+    "status": "pendente",
+    "submitted_at": "2025-11-16T20:02:24.468392"
+  },
+  "sub_1763334370_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439707880218427535,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439707880218427535/1439708855926784091/468Ipvb.png?ex=691b80db&is=691a2f5b&hm=a20172f956abf530c80083a07f24268901f3fb477f4bd6fda3f9ed6259c10223&"
+    ],
+    "message_id": 1439708856216326155,
+    "status": "pendente",
+    "submitted_at": "2025-11-16T20:06:10.420928"
+  },
+  "sub_1763340351_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439733914997493963,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439733914997493963/1439733942763917414/IMG_0993.png?ex=691b9838&is=691a46b8&hm=7a86e92cd6f06070c68ca9a88f2576e872fef3fffd9fc74c295ebd6edcec7c9f&"
+    ],
+    "message_id": 1439733943132880946,
+    "status": "pendente",
+    "submitted_at": "2025-11-16T21:45:51.646492"
+  },
+  "sub_1763340949_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439736415637471375,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439736415637471375/1439736449682509963/IMG_0992.jpg?ex=691b9a8e&is=691a490e&hm=16752ebace76d58289542fbfd7a0a3f24373187c3503265948be6531e6aef93c&"
+    ],
+    "message_id": 1439736449950810344,
+    "status": "aprovado",
+    "submitted_at": "2025-11-16T21:55:49.326783",
+    "approved_by": 1202321513689399367,
+    "approved_at": "2025-11-16T21:55:54.430053"
+  },
+  "sub_1763340981_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439736415637471375,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439736415637471375/1439736586043392136/IMG_0991.jpg?ex=691b9aaf&is=691a492f&hm=3abc20830b609b9fc47eb34761bf4b8edcdadf01fa767864e4ecbf11cf6b560b&"
+    ],
+    "message_id": 1439736586324676819,
+    "status": "rejeitado",
+    "submitted_at": "2025-11-16T21:56:21.925334",
+    "rejected_by": 1202321513689399367,
+    "rejected_at": "2025-11-16T21:56:24.059400"
+  },
+  "sub_1763341121_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439737121735966850,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439737121735966850/1439737172352827534/IMG_0994.png?ex=691b9b3a&is=691a49ba&hm=0cb2c953b9718569cdc478d5f8d9517c905c12f0214ba961cb85c94f66ea0177&"
+    ],
+    "message_id": 1439737172600160286,
+    "status": "aprovado",
+    "submitted_at": "2025-11-16T21:58:41.507805",
+    "approved_by": 1202321513689399367,
+    "approved_at": "2025-11-16T21:58:44.830121"
+  },
+  "sub_1763341190_1202321513689399367": {
+    "user_id": 1202321513689399367,
+    "channel_id": 1439737415559548998,
+    "attachments": [
+      "https://cdn.discordapp.com/attachments/1439737415559548998/1439737463139602462/IMG_0994.png?ex=691b9b80&is=691a4a00&hm=f19329c6f5ecb97c94d973d879a2d0de99e88e9139e605360ccc7bd79f9107bc&"
+    ],
+    "message_id": 1439737463345250324,
+    "status": "aprovado",
+    "submitted_at": "2025-11-16T21:59:50.749462",
+    "approved_by": 1202321513689399367,
+    "approved_at": "2025-11-16T22:00:01.588154"
+  }
+}
